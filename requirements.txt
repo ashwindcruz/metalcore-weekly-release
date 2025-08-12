@@ -1,0 +1,6 @@
+# Core dependencies for Metalcore Weekly Release Playlist Creator
+spotipy==2.25.1
+python-dotenv==1.1.1
+requests==2.32.4
+beautifulsoup4==4.13.4
+redis==6.4.0
